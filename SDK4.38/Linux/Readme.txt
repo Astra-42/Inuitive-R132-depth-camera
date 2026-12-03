@@ -1,0 +1,2 @@
+inudev_4.38.0001.16-1_amd64.deb   ----x86架构 SDK驱动  通过sudo dpkg -i inudev_4.36.0003.02-1_amd64.deb安装或者通过sdkinstall脚本安装
+InuSW_4.38.0001.16_fPro_linux_gcc-7.3_armv8.tar.gz   --arm64架构 SDK驱动   通过sdkinstall脚本安装
