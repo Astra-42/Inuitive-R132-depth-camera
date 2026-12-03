@@ -87,19 +87,19 @@ unzip SDK4.38/ROS1/ros1.zip && cd ros1    # ROS2 用 ros2.zip
 
 ## 大体积安装包（Release 附件）
 
-GitHub 单文件上限 100 MiB，下列文件无法进 Git，改放在 [Releases](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/tag/assets-4.38-and-4.14) 里，下载后放回对应目录即可使用：
+GitHub 单文件上限 100 MiB，下列文件无法进 Git，改放在 [Releases](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/tag/assets-4.38-and-4.14) 里，下载后放回对应目录即可使用：
 
 | 文件 | 大小 | 原目录 |
 | --- | --- | --- |
-| [InuDev_CNN_4000_4.38.0001.16_X64.exe](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDev_CNN_4000_4.38.0001.16_X64.exe) | 949 MiB | `SDK4.38/windows SDK/` |
-| [InuDev_Pro_4.38.0001.16_X64.exe](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDev_Pro_4.38.0001.16_X64.exe) | 157 MiB | `SDK4.38/windows SDK/` |
-| [InuSW_4.38.0001.16_fPro_linux_gcc-7.3_armv8.tar.gz](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuSW_4.38.0001.16_fPro_linux_gcc-7.3_armv8.tar.gz) | 228 MiB | `SDK4.38/Linux/` |
-| [inudev_4.38.0001.16-1_amd64.deb](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/inudev_4.38.0001.16-1_amd64.deb) | 171 MiB | `SDK4.38/Linux/` |
-| [InuDemo20260209SDK438.zip](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDemo20260209SDK438.zip) | 132 MiB | `SDK4.38/windows上位机测试工具/` |
-| [InuDev_Pro_4.14.0003.46_X64.exe](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDev_Pro_4.14.0003.46_X64.exe) | 159 MiB | `银牛R132相机驱动及文档/4.14.0003.46/WindowsX64/` |
-| [inudev_4.14.0003.46-1_arm64.deb](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/inudev_4.14.0003.46-1_arm64.deb) | 256 MiB | `银牛R132相机驱动及文档/4.14.0003.46/Linux64_ARMv8_gcc-7.4/` |
-| [inudev_4.14.0003.46-1_amd64.deb](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/inudev_4.14.0003.46-1_amd64.deb) | 163 MiB | `银牛R132相机驱动及文档/4.14.0003.46/Linux64_AMD64_gcc-7.4/` |
-| [InuSampleApp_Full_4.14.0003.46.tar.gz](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuSampleApp_Full_4.14.0003.46.tar.gz) | 197 MiB | `银牛R132相机驱动及文档/4.14.0003.46/Android27_8.1_PRO/` |
+| [InuDev_CNN_4000_4.38.0001.16_X64.exe](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDev_CNN_4000_4.38.0001.16_X64.exe) | 949 MiB | `SDK4.38/windows SDK/` |
+| [InuDev_Pro_4.38.0001.16_X64.exe](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDev_Pro_4.38.0001.16_X64.exe) | 157 MiB | `SDK4.38/windows SDK/` |
+| [InuSW_4.38.0001.16_fPro_linux_gcc-7.3_armv8.tar.gz](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuSW_4.38.0001.16_fPro_linux_gcc-7.3_armv8.tar.gz) | 228 MiB | `SDK4.38/Linux/` |
+| [inudev_4.38.0001.16-1_amd64.deb](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/inudev_4.38.0001.16-1_amd64.deb) | 171 MiB | `SDK4.38/Linux/` |
+| [InuDemo20260209SDK438.zip](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDemo20260209SDK438.zip) | 132 MiB | `SDK4.38/windows上位机测试工具/` |
+| [InuDev_Pro_4.14.0003.46_X64.exe](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDev_Pro_4.14.0003.46_X64.exe) | 159 MiB | `银牛R132相机驱动及文档/4.14.0003.46/WindowsX64/` |
+| [inudev_4.14.0003.46-1_arm64.deb](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/inudev_4.14.0003.46-1_arm64.deb) | 256 MiB | `银牛R132相机驱动及文档/4.14.0003.46/Linux64_ARMv8_gcc-7.4/` |
+| [inudev_4.14.0003.46-1_amd64.deb](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/inudev_4.14.0003.46-1_amd64.deb) | 163 MiB | `银牛R132相机驱动及文档/4.14.0003.46/Linux64_AMD64_gcc-7.4/` |
+| [InuSampleApp_Full_4.14.0003.46.tar.gz](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuSampleApp_Full_4.14.0003.46.tar.gz) | 197 MiB | `银牛R132相机驱动及文档/4.14.0003.46/Android27_8.1_PRO/` |
 
 被上面替换掉的目录里都留了 `README.md`，写明该目录缺哪个文件、去哪里取。
 

@@ -4,6 +4,6 @@
 
 | 文件 | 大小 |
 | --- | --- |
-| [inudev_4.14.0003.46-1_amd64.deb](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/inudev_4.14.0003.46-1_amd64.deb) | 163 MiB |
+| [inudev_4.14.0003.46-1_amd64.deb](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/inudev_4.14.0003.46-1_amd64.deb) | 163 MiB |
 
 全部大文件清单见仓库根目录 `README.md` 的「大体积安装包」一节。

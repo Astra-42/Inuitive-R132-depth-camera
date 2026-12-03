@@ -4,6 +4,6 @@
 
 | 文件 | 大小 |
 | --- | --- |
-| [InuSampleApp_Full_4.14.0003.46.tar.gz](https://github.com/LLR-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuSampleApp_Full_4.14.0003.46.tar.gz) | 197 MiB |
+| [InuSampleApp_Full_4.14.0003.46.tar.gz](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuSampleApp_Full_4.14.0003.46.tar.gz) | 197 MiB |
 
 全部大文件清单见仓库根目录 `README.md` 的「大体积安装包」一节。
