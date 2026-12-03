@@ -4,6 +4,6 @@
 
 | 文件 | 大小 |
 | --- | --- |
-| [InuDemo20260209SDK438.zip        ](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDemo20260209SDK438.zip        ) | 132 MiB |
+| [InuDemo20260209SDK438.zip](https://github.com/Astra-42/Inuitive-R132-depth-camera/releases/download/assets-4.38-and-4.14/InuDemo20260209SDK438.zip) | 132 MiB |
 
 全部大文件清单见仓库根目录 `README.md` 的「大体积安装包」一节。
